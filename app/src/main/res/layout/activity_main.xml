@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Задание 1: SharedPreferences"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Введите имя пользователя" />
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Сохранить имя" />
+
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Удалить имя" />
+
+        <TextView
+            android:id="@+id/tvOutput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Сохраненное имя"
+            android:padding="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Задание 2: SQLite (Игры)"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Название игры" />
+
+        <EditText
+            android:id="@+id/etStudio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Студия" />
+
+        <EditText
+            android:id="@+id/etYear"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Год выпуска"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etGenre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Жанр" />
+
+        <EditText
+            android:id="@+id/etRating"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Рейтинг (например 8.5)"
+            android:inputType="numberDecimal" />
+
+        <Button
+            android:id="@+id/btnAddGame"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Добавить игру" />
+
+        <Button
+            android:id="@+id/btnFindGame"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Найти игру (по названию)" />
+
+        <Button
+            android:id="@+id/btnUpdateGame"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Изменить игру (по названию)" />
+
+        <Button
+            android:id="@+id/btnDeleteGame"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Удалить игру (по названию)" />
+
+        <TextView
+            android:id="@+id/tvGameOutput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Результат операций с БД"
+            android:padding="8dp" />
+
+    </LinearLayout>
+</ScrollView>
+
+
